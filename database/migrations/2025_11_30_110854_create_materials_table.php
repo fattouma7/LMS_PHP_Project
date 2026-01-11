@@ -6,21 +6,21 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-  
-   public function up(): void
+
+    public function up(): void
     {
         Schema::create('materials', function (Blueprint $table) {
-            $table->char('mid', 5)->primary();   
-            $table->string('title', 70);          
-            $table->char('cid', 5);                  
+            $table->char('mid', 5)->primary();
+            $table->string('title', 70);
+            $table->char('cid', 5);
 
-           
+
             $table->foreign('cid')
-                  ->references('cid')
-                  ->on('courses')
-                  ->onDelete('cascade');       
+                ->references('cid')
+                ->on('courses')
+                ->onDelete('cascade');
 
-            $table->timestamps();                     
+            $table->timestamps();
         });
     }
 

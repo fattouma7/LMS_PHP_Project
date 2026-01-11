@@ -8,9 +8,7 @@ use Illuminate\Support\Facades\DB;
 use App\Models\Enrollment;
 class EnrollmentTableSeeder extends Seeder
 {
-    /**
-     * Run the database seeds.
-     */
+    
     public function run(): void
     {
         DB::table('enrollment')->insert([

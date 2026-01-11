@@ -7,9 +7,7 @@ use Illuminate\Database\Seeder;
 use App\Models\Material;
 class MaterialsTableSeeder extends Seeder
 {
-    /**
-     * Run the database seeds.
-     */
+    
     public function run(): void
     {
         Material::create(['mid'=>'M001','cid'=>'C001','title'=>'Algebra Chapter 1 Notes']);

@@ -7,9 +7,7 @@ use Illuminate\Database\Seeder;
 use App\Models\Course;
 class CoursesTableSeeder extends Seeder
 {
-    /**
-     * Run the database seeds.
-     */
+    
     public function run(): void
     {
         Course::create(['cid'=>'C001','tid'=>'T001','cname'=>'Algebra 101','description'=>'Basic algebra course']);

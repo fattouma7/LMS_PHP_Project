@@ -7,9 +7,7 @@ use Illuminate\Database\Seeder;
 use App\Models\Assignment;
 class AssignmentsTableSeeder extends Seeder
 {
-    /**
-     * Run the database seeds.
-     */
+    
     public function run(): void
     {
         Assignment::create(['aid'=>'A001','cid'=>'C001','tid'=>'T001','due_date'=>'2025-12-10']);

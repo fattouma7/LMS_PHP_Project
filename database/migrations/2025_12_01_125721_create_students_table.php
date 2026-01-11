@@ -17,7 +17,7 @@ public function up(): void
             $table->string('address', 100)->nullable();  
             $table->integer('yearLevel')->default(1);    
             $table->string('password',255); 
-            // Foreign Key
+            
             $table->char('aid', 5)->nullable();                      
             $table->foreign('aid')
                   ->references('aid')
